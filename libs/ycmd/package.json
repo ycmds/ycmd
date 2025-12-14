@@ -1,7 +1,7 @@
 {
   "name": "ycmd",
   "version": "0.27.0",
-  "description": "LSK.js CLI (Command Line Interface) is the easiest way to create and manage LSK.js project",
+  "description": "CLI framework for distributed commands on Yargs",
   "author": "Igor Suvorov <hi@isuvorov.com> (https://github.com/isuvorov)",
   "private": false,
   "scripts": {
@@ -58,19 +58,20 @@
     }
   },
   "///": "//////////========================/////////========================/////////========================/////////",
-  "repository": "https://github.com/lskjs/lskjs/tree/master//libs-cli/lsk",
-  "homepage": "https://github.com/lskjs/cli",
-  "bugs": "https://github.com/lskjs/lskjs/issues",
+  "repository": "https://github.com/ycmds/ycmd/tree/main/libs/ycmd",
+  "homepage": "https://github.com/ycmds/ycmd/tree/main/libs/ycmd#readme",
+  "bugs": "https://github.com/ycmds/ycmd/issues",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
   },
   "keywords": [
-    "lskjs",
-    "lsk",
+    "ycmd",
+    "yargs",
     "cli",
-    "helper"
+    "framework",
+    "commands"
   ],
   "////": "/////////========================/////////========================/////////========================/////////"
 }

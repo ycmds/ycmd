@@ -1,7 +1,7 @@
 {
   "name": "@ycmd/creds",
   "version": "0.27.0",
-  "description": "LSK.js CLI Creds is the easiest way to manage GitHub / Gitlab secrets and credentials",
+  "description": "CLI tool for managing GitHub / GitLab secrets and credentials",
   "author": "Igor Suvorov <hi@isuvorov.com> (https://github.com/isuvorov)",
   "private": false,
   "scripts": {
@@ -66,19 +66,21 @@
     }
   },
   "///": "//////////========================/////////========================/////////========================/////////",
-  "repository": "https://github.com/lskjs/libs",
-  "homepage": "https://github.com/lskjs/cli",
-  "bugs": "https://github.com/lskjs/libs/issues",
+  "repository": "https://github.com/ycmds/ycmd/tree/main/libs/creds",
+  "homepage": "https://github.com/ycmds/ycmd/tree/main/libs/creds#readme",
+  "bugs": "https://github.com/ycmds/ycmd/issues",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
   },
   "keywords": [
-    "lskjs",
-    "lsk",
-    "cli",
-    "helper"
+    "ycmd",
+    "creds",
+    "credentials",
+    "github",
+    "gitlab",
+    "secrets"
   ],
   "////": "/////////========================/////////========================/////////========================/////////"
 }
