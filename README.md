@@ -1,6 +1,6 @@
 # 🚀 YCMD – CLI Framework for Distributed Commands
 
-[![LSK logo](https://badgen.net/badge/icon/MADE%20BY%20LSK?icon=zeit&label&color=red&labelColor=red)](https://github.com/lskjs)
+[![LSK.js](https://github.com/lskjs/presets/raw/main/docs/badge.svg)](https://github.com/lskjs)
 [![NPM version](https://badgen.net/npm/v/ycmd)](https://www.npmjs.com/package/ycmd)
 [![NPM downloads](https://badgen.net/npm/dt/ycmd)](https://www.npmjs.com/package/ycmd)
 [![Package size](https://badgen.net/github/license/ycmds/ycmd)](https://github.com/ycmds/ycmd/blob/main/LICENSE)
